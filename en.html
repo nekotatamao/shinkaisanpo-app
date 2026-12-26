@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d6c9c">
+<title>Deep Sea Drift Support</title>
+<meta name="description" content="Do nothing. Drift into the deep. Support for Deep Sea Drift, a relaxing app that sinks slowly from the surface to the deep sea around Japan.">
+<meta property="og:title" content="Deep Sea Drift">
+<meta property="og:description" content="Do nothing. Drift into the deep. A slow, first-person dive of about 30 minutes, from the surface to 1,000 m.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nekotatamao.github.io/shinkaisanpo-app/en.html">
+<meta property="og:image" content="https://nekotatamao.github.io/shinkaisanpo-app/og_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ja" href="./">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root { --ink: #f3fbff; --soft: #b9dcec; --glow: #78f5e3; --line: rgba(200, 240, 250, .26); --glass: rgba(6, 40, 74, .46); }
+  * { box-sizing: border-box; }
+  html { background: #02060f; }
+  body { margin: 0; color: var(--ink); font-family: "Hiragino Maru Gothic ProN", ui-rounded, -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", sans-serif; line-height: 1.9;
+         background: linear-gradient(#0d6c9c 0, #0a5486 420px, #06376a 30%, #041f47 58%, #030d24 84%, #02060f 100%); min-height: 100vh; padding: 0 16px 72px; -webkit-text-size-adjust: 100%; }
+  main { max-width: 700px; margin: 0 auto; }
+  a { color: var(--glow); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--glow); outline-offset: 3px; border-radius: 6px; }
+  .nav { display: flex; justify-content: space-between; margin: 0; padding: 16px 0 6px; font-size: 15px; }
+  .nav a { display: inline-block; padding: 8px 2px; }
+  h1, .name { font-family: "Hiragino Mincho ProN", "New York", ui-serif, "Yu Mincho", Georgia, serif; font-weight: 600; line-height: 1.35; margin: 0; }
+  h1 { font-size: 32px; }
+  h2 { font-family: "Hiragino Mincho ProN", "New York", ui-serif, "Yu Mincho", Georgia, serif; font-weight: 600; font-size: 21px; margin: 44px 0 12px; }
+  .lead { color: var(--soft); margin: 4px 0 0; }
+  .glass { background: var(--glass); border: 1px solid var(--line); border-radius: 28px; padding: 10px 24px 14px; margin: 20px 0; }
+  ul { padding-left: 1.25em; margin: 10px 0; }
+  li { margin: 7px 0; }
+  li::marker { color: var(--glow); }
+  dt { font-weight: 700; margin-top: 18px; }
+  dd { margin: 4px 0 18px; color: #dcf1f9; }
+  footer { margin-top: 56px; color: var(--soft); font-size: 14px; }
+  header { display: flex; align-items: center; gap: 18px; margin: 8px 0 24px; }
+  header img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 8px 24px rgba(0, 20, 50, .45); }
+  .hero { margin: 0 0 26px; }
+  .hero img { display: block; width: 100%; height: auto; border-radius: 28px; box-shadow: 0 12px 36px rgba(0, 16, 44, .45); }
+  .hero figcaption { margin-top: 14px; text-align: center; font-family: "Hiragino Mincho ProN", "New York", ui-serif, "Yu Mincho", Georgia, serif; font-weight: 600; font-size: 22px; }
+
+  /* 深さの糸。アプリの画面の右端と同じ */
+  .thread { list-style: none; margin: 26px 0; padding: 4px 0 4px 34px; position: relative; }
+  .thread::before { content: ""; position: absolute; left: 10px; top: 12px; bottom: 14px; width: 2px; border-radius: 2px; background: linear-gradient(#ffe6a8, #7fd8ee 30%, #2f7fc0 65%, #78f5e3); }
+  .thread li { position: relative; margin: 0 0 18px; }
+  .thread li::before { content: ""; position: absolute; left: -29px; top: 11px; width: 12px; height: 12px; border-radius: 50%; background: #ffe6a8; box-shadow: 0 0 14px 3px rgba(255, 230, 168, .55); }
+  .thread li + li::before { background: #9be3f2; box-shadow: 0 0 12px 2px rgba(155, 227, 242, .5); }
+  .thread li + li + li::before { background: #78f5e3; box-shadow: 0 0 16px 4px rgba(120, 245, 227, .6); }
+  .thread b { display: block; font-weight: 600; font-family: "Hiragino Mincho ProN", "New York", ui-serif, "Yu Mincho", Georgia, serif; font-size: 18px; }
+  .thread span { color: var(--soft); }
+  @media (max-width: 420px) { h1 { font-size: 27px; } header { gap: 14px; } header img { width: 74px; height: 74px; border-radius: 17px; } .glass { padding: 6px 18px 10px; border-radius: 22px; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="nav"><span></span><a href="./" hreflang="ja" lang="ja">日本語</a></p>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Deep Sea Drift</h1>
+      <p class="lead">Do nothing. Drift into the deep.</p>
+    </div>
+  </header>
+  <figure class="hero">
+    <img src="hero.jpg" width="1400" height="560" alt="A whale shark and a sea turtle in blue water under a sunset sky, with a red jelly and a glowing anglerfish in the black sea far below">
+    <figcaption>Thirty minutes underwater, as if you were there</figcaption>
+  </figure>
+  <!-- 配信が始まったら、ここに App Store へのボタンを置く(RELEASE.md「配信したあと」) -->
+
+  <p>Deep Sea Drift takes you on a slow dive into the seas around Japan. Open the app and simply watch: you sink gently from the bright surface, float through the deep with only your light, and rise to the surface again.</p>
+
+  <ol class="thread">
+    <li><b>0 to 200 m (660 ft): Sunlit Zone</b><span>About 12 minutes, with reef fish and sardine shoals</span></li>
+    <li><b>200 to 1,000 m (3,300 ft): Twilight Zone</b><span>About 13 minutes. Daylight fades and glowing creatures appear</span></li>
+    <li><b>1,000 m: Midnight Zone</b><span>About 5 minutes adrift in your light, then 2 minutes back to the surface</span></li>
+  </ol>
+
+  <h2>How to use it</h2>
+  <ul>
+    <li>The dive starts by itself when you open the app. There is nothing to control.</li>
+    <li>Touch the sea once to show the buttons and the depth. They fade after 5 seconds.</li>
+    <li>Drag to look around. Touch a fish to see its name. Touch the water and a shoal parts, then gathers again.</li>
+    <li>Tap Drift Here to stay at the current depth.</li>
+    <li>Choose a Sea lets you change the sea, pace, sky and number of dives.</li>
+  </ul>
+
+  <h2>Questions</h2>
+  <section class="glass">
+    <dl>
+      <dt>The screen is completely dark</dt>
+      <dd>Below about 800 m (2,600 ft) there is almost no light, just like the real sea. Wait a moment and creatures will drift into your light. If it is too dark, raise Settings &gt; Display &gt; Brightness.</dd>
+      <dt>I can't find the buttons</dt>
+      <dd>They fade after 5 seconds so they stay out of the way. Touch anywhere on the sea to bring them back.</dd>
+      <dt>There are creatures I haven't met</dt>
+      <dd>Each one has its own depth, sea, season and time of day. Open it in the Field Guide, check Where to Find It, and choose that sea. Rare creatures really are rare.</dd>
+      <dt>The screen stays on and uses battery</dt>
+      <dd>Auto-lock is turned off only while you dive. By default the app rests at the surface after three dives and lets your screen lock again. Change this in Choose a Sea &gt; Number of Dives, or use the Sleep Timer to stop sooner.</dd>
+      <dt>There's no sound</dt>
+      <dd>The app is silent when your device is muted. Also check Settings &gt; Sound and Notices &gt; Ocean Sound.</dd>
+      <dt>There's a creature I don't like</dt>
+      <dd>Settings &gt; Display &gt; Hide Creatures You Dislike lets you hide whole groups, such as sharks or eels.</dd>
+      <dt>It makes me a little dizzy</dt>
+      <dd>Turn on Reduce Motion in iOS Settings &gt; Accessibility &gt; Motion, and the view will no longer turn by itself. You can also turn off Settings &gt; Display &gt; Look toward nearby creatures in the app.</dd>
+      <dt>How do I move my records to another device?</dt>
+      <dd>With iCloud on and the same Apple Account, your Field Guide and Dive Log sync automatically. You can also export a backup file from Settings &gt; Records and import it on the other device.</dd>
+      <dt>I saw an ad that bothered me</dt>
+      <dd>Tap the small mark in the corner of the ad (ⓘ or ×) to report it to Google and stop seeing it. If an ad isn't right for bedtime, please tell us through the contact form below as well. Send us the date and time and what the ad showed (a screenshot helps), and we will block it.</dd>
+      <dt>How do I remove the ads?</dt>
+      <dd>Settings &gt; Ads &gt; Remove Ads is a one-time purchase that turns off every ad. On a new device, tap Restore Purchases in the same section.</dd>
+    </dl>
+  </section>
+
+  <h2>Contact</h2>
+  <p>Please send bug reports and comments through the <a href="https://forms.gle/fGAmbeLDpshgbAM8A">contact form</a>. It helps if you include the version shown in the app under Settings &gt; About.</p>
+
+  <footer>
+    <p>Many of the 3D models are based on scans of real specimens published by <a href="https://ffish.asia/">ffish.asia</a> under CC0.</p>
+    <p><a href="privacy-en.html">Privacy Policy</a></p>
+    <p>© 2026 Susumu Yamanaka</p>
+  </footer>
+</main>
+</body>
+</html>

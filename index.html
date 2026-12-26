@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d6c9c">
+<title>深海さんぽ サポート</title>
+<meta name="description" content="なにもしないで、深海まで。日本の海を、海面から深海までゆっくり潜っていく癒やしのアプリ「深海さんぽ」のサポートページです。">
+<meta property="og:title" content="深海さんぽ">
+<meta property="og:description" content="なにもしないで、深海まで。海面から水深1,000mへ、ゆっくり沈んでいく30分。眺めるだけのアプリです。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nekotatamao.github.io/shinkaisanpo-app/">
+<meta property="og:image" content="https://nekotatamao.github.io/shinkaisanpo-app/og_ja.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root { --ink: #f3fbff; --soft: #b9dcec; --glow: #78f5e3; --line: rgba(200, 240, 250, .26); --glass: rgba(6, 40, 74, .46); }
+  * { box-sizing: border-box; }
+  html { background: #02060f; }
+  body { margin: 0; color: var(--ink); font-family: "Hiragino Maru Gothic ProN", ui-rounded, -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", sans-serif; line-height: 1.9;
+         background: linear-gradient(#0d6c9c 0, #0a5486 420px, #06376a 30%, #041f47 58%, #030d24 84%, #02060f 100%); min-height: 100vh; padding: 0 16px 72px; -webkit-text-size-adjust: 100%; }
+  main { max-width: 700px; margin: 0 auto; }
+  a { color: var(--glow); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--glow); outline-offset: 3px; border-radius: 6px; }
+  .nav { display: flex; justify-content: space-between; margin: 0; padding: 16px 0 6px; font-size: 15px; }
+  .nav a { display: inline-block; padding: 8px 2px; }
+  h1, .name { font-family: "Hiragino Mincho ProN", "New York", ui-serif, "Yu Mincho", Georgia, serif; font-weight: 600; line-height: 1.35; margin: 0; }
+  h1 { font-size: 32px; }
+  h2 { font-family: "Hiragino Mincho ProN", "New York", ui-serif, "Yu Mincho", Georgia, serif; font-weight: 600; font-size: 21px; margin: 44px 0 12px; }
+  .lead { color: var(--soft); margin: 4px 0 0; }
+  .glass { background: var(--glass); border: 1px solid var(--line); border-radius: 28px; padding: 10px 24px 14px; margin: 20px 0; }
+  ul { padding-left: 1.25em; margin: 10px 0; }
+  li { margin: 7px 0; }
+  li::marker { color: var(--glow); }
+  dt { font-weight: 700; margin-top: 18px; }
+  dd { margin: 4px 0 18px; color: #dcf1f9; }
+  footer { margin-top: 56px; color: var(--soft); font-size: 14px; }
+  header { display: flex; align-items: center; gap: 18px; margin: 8px 0 24px; }
+  header img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 8px 24px rgba(0, 20, 50, .45); }
+  .hero { margin: 0 0 26px; }
+  .hero img { display: block; width: 100%; height: auto; border-radius: 28px; box-shadow: 0 12px 36px rgba(0, 16, 44, .45); }
+  .hero figcaption { margin-top: 14px; text-align: center; font-family: "Hiragino Mincho ProN", "New York", ui-serif, "Yu Mincho", Georgia, serif; font-weight: 600; font-size: 22px; }
+
+  /* 深さの糸。アプリの画面の右端と同じ */
+  .thread { list-style: none; margin: 26px 0; padding: 4px 0 4px 34px; position: relative; }
+  .thread::before { content: ""; position: absolute; left: 10px; top: 12px; bottom: 14px; width: 2px; border-radius: 2px; background: linear-gradient(#ffe6a8, #7fd8ee 30%, #2f7fc0 65%, #78f5e3); }
+  .thread li { position: relative; margin: 0 0 18px; }
+  .thread li::before { content: ""; position: absolute; left: -29px; top: 11px; width: 12px; height: 12px; border-radius: 50%; background: #ffe6a8; box-shadow: 0 0 14px 3px rgba(255, 230, 168, .55); }
+  .thread li + li::before { background: #9be3f2; box-shadow: 0 0 12px 2px rgba(155, 227, 242, .5); }
+  .thread li + li + li::before { background: #78f5e3; box-shadow: 0 0 16px 4px rgba(120, 245, 227, .6); }
+  .thread b { display: block; font-weight: 600; font-family: "Hiragino Mincho ProN", "New York", ui-serif, "Yu Mincho", Georgia, serif; font-size: 18px; }
+  .thread span { color: var(--soft); }
+  @media (max-width: 420px) { h1 { font-size: 27px; } header { gap: 14px; } header img { width: 74px; height: 74px; border-radius: 17px; } .glass { padding: 6px 18px 10px; border-radius: 22px; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="nav"><span></span><a href="en.html" hreflang="en" lang="en">English</a></p>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>深海さんぽ</h1>
+      <p class="lead">なにもしないで、深海まで。</p>
+    </div>
+  </header>
+  <figure class="hero">
+    <img src="hero.jpg" width="1400" height="560" alt="夕焼けの空の下、明るい海をジンベエザメとウミガメが泳ぎ、その下の真っ暗な深海に、赤いクラゲと、青い光をともすチョウチンアンコウがいる絵">
+    <figcaption>自分が潜っているような、30分の海</figcaption>
+  </figure>
+  <!-- 配信が始まったら、ここに App Store へのボタンを置く(RELEASE.md「配信したあと」) -->
+
+  <p>あなた自身が、日本の海へ潜っていくアプリです。開いたら、あとは眺めているだけ。明るい海面からゆっくり沈み、ライトの中で深海を漂って、また水面へ戻ってきます。</p>
+
+  <ol class="thread">
+    <li><b>0〜200m　日のあたる海</b><span>約12分。サンゴ礁の魚や、イワシの群れ</span></li>
+    <li><b>200〜1,000m　たそがれの海</b><span>約13分。光が消えていき、発光する生き物が現れます</span></li>
+    <li><b>1,000m　まっ暗な海</b><span>約5分。ライトの中を漂って、約2分で水面へ</span></li>
+  </ol>
+
+  <h2>使い方</h2>
+  <ul>
+    <li>開くと、自動で潜り始めます。操作はいりません。</li>
+    <li>海に一度触れると、ボタンと水深が出ます。5秒たつと消えます。</li>
+    <li>指でなぞると、まわりを見回せます。魚に触れると名前がわかり、水に触れると群れが分かれて、また集まります。</li>
+    <li>「ここで漂う」を押すと、いまの深さにとどまります。</li>
+    <li>「海を選ぶ」で、海・速さ・空の明るさ・潜る回数を変えられます。</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+  <section class="glass">
+    <dl>
+      <dt>画面がまっ暗です</dt>
+      <dd>水深800mより下は、本物の海と同じように、ほとんど光がありません。ライトのまわりに生き物が現れるのをお待ちください。暗すぎるときは「設定」→「見え方」→「海の明るさ」で明るくできます。</dd>
+      <dt>ボタンが見えません</dt>
+      <dd>潜っている間は、じゃまにならないように5秒で消えます。海のどこかに一度触れると、また出てきます。</dd>
+      <dt>会えない生き物がいます</dt>
+      <dd>生き物ごとに、すむ深さ・海・季節・昼と夜がちがいます。図鑑の詳しい画面で「会いやすい海」を見て、その海を選んでみてください。めずらしい生き物は、会いにくくなっています。</dd>
+      <dt>画面が消えずに、電池が減ります</dt>
+      <dd>潜っている間は、画面の自動ロックを止めています。標準では3回潜ると水面で休み、元に戻ります。回数は「海を選ぶ」→「潜る回数」で、途中で終えたいときは「おやすみタイマー」で変えられます。</dd>
+      <dt>音が出ません</dt>
+      <dd>消音モードのときは鳴りません。「設定」→「音とお知らせ」→「海の音」もご確認ください。</dd>
+      <dt>苦手な生き物がいます</dt>
+      <dd>「設定」→「見え方」→「苦手な生き物を出さない」で、サメや長い魚などを、なかまごとに出さないようにできます。</dd>
+      <dt>見ていると酔いそうです</dt>
+      <dd>iOS の「設定」→「アクセシビリティ」→「動作」→「視差効果を減らす」をオンにすると、視線が自動で動かなくなります。アプリの「設定」→「見え方」→「近くの生き物へ視線を向ける」をオフにしても同じです。</dd>
+      <dt>記録を別の端末に移したい</dt>
+      <dd>同じ Apple アカウントで iCloud がオンなら、図鑑と日誌は自動で同期されます。「設定」→「記録」からバックアップのファイルを書き出して、別の端末で読みこむこともできます。</dd>
+      <dt>広告の内容が気になります</dt>
+      <dd>広告のすみの小さな印（ⓘ や ×）を押すと、その広告を Google に知らせて、出ないようにできます。眠る前にふさわしくない広告を見かけたときは、下のお問い合わせフォームからもお知らせください。日時・広告の内容（画面の写真があると助かります）をうかがって、出ないように止めます。</dd>
+      <dt>広告を消したい</dt>
+      <dd>「設定」→「広告」→「広告を消す」（500円・買い切り）で、すべての広告が消えます。機種変更のときは、同じところの「購入を復元」を押してください。</dd>
+    </dl>
+  </section>
+
+  <h2>お問い合わせ</h2>
+  <p>不具合やご意見は、<a href="https://forms.gle/fGAmbeLDpshgbAM8A">お問い合わせフォーム</a>からお寄せください。アプリの「設定」→「このアプリ」に出ているバージョンを書いていただくと、調べやすくなります。</p>
+
+  <footer>
+    <p>魚などの3Dモデルの多くは、<a href="https://ffish.asia/">ffish.asia</a> が CC0 で公開している、実物の標本の3Dスキャンをもとにしています。</p>
+    <p><a href="privacy.html">プライバシーポリシー</a></p>
+    <p>© 2026 Susumu Yamanaka</p>
+  </footer>
+</main>
+</body>
+</html>
